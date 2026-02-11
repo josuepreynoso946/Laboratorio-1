@@ -1,0 +1,36 @@
+<ASSEMBLER_INFO>
+ <VERSION>2.2.8</VERSION>
+ <DEVICE>"ATmega328P"</DEVICE>
+ <WORKING_DIR>C:\Users\josue\OneDrive\Desktop\Micros\Lab 1\Laboratorio 1\Laboratorio 1\Debug</WORKING_DIR>
+ <INCLUDE_PATH>
+  <DIR>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc</DIR>
+  <DIR>C:\Program Files (x86)\Atmel\Studio\7.0\toolchain\avr8\avrassembler\Include</DIR>
+  <DIR></DIR>
+ </INCLUDE_PATH>
+ <SOURCE_FILE>C:\Users\josue\OneDrive\Desktop\Micros\Lab 1\Laboratorio 1\Laboratorio 1\main.asm</SOURCE_FILE>
+ <INCLUDED_FILES>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc\m328Pdef.inc</FILE>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc\M328PDEF.inc</FILE>
+ </INCLUDED_FILES>
+ <OBJECT_FILES>
+  <FILE>C:\Users\josue\OneDrive\Desktop\Micros\Lab 1\Laboratorio 1\Laboratorio 1\Debug\Laboratorio 1.obj</FILE>
+ </OBJECT_FILES>
+ <HEX_FILES>
+  <FILE>Laboratorio 1.hex</FILE>
+ </HEX_FILES>
+ <OUTPUT_FILES>
+  <FILE>Laboratorio 1.map</FILE>
+  <FILE>Laboratorio 1.lss</FILE>
+ </OUTPUT_FILES>
+ <LABELS>
+  <SETUP><FILE>C:\Users\josue\OneDrive\Desktop\Micros\Lab 1\Laboratorio 1\Laboratorio 1\main.asm</FILE><LINE>25</LINE></SETUP>
+  <MAIN_LOOP><FILE>C:\Users\josue\OneDrive\Desktop\Micros\Lab 1\Laboratorio 1\Laboratorio 1\main.asm</FILE><LINE>61</LINE></MAIN_LOOP>
+  <SUMAS><FILE>C:\Users\josue\OneDrive\Desktop\Micros\Lab 1\Laboratorio 1\Laboratorio 1\main.asm</FILE><LINE>87</LINE></SUMAS>
+  <SUMAS1><FILE>C:\Users\josue\OneDrive\Desktop\Micros\Lab 1\Laboratorio 1\Laboratorio 1\main.asm</FILE><LINE>98</LINE></SUMAS1>
+  <RESTAS><FILE>C:\Users\josue\OneDrive\Desktop\Micros\Lab 1\Laboratorio 1\Laboratorio 1\main.asm</FILE><LINE>109</LINE></RESTAS>
+  <RESTAS1><FILE>C:\Users\josue\OneDrive\Desktop\Micros\Lab 1\Laboratorio 1\Laboratorio 1\main.asm</FILE><LINE>120</LINE></RESTAS1>
+  <SUMATORIA><FILE>C:\Users\josue\OneDrive\Desktop\Micros\Lab 1\Laboratorio 1\Laboratorio 1\main.asm</FILE><LINE>130</LINE></SUMATORIA>
+  <DELAY><FILE>C:\Users\josue\OneDrive\Desktop\Micros\Lab 1\Laboratorio 1\Laboratorio 1\main.asm</FILE><LINE>143</LINE></DELAY>
+  <LOOP2><FILE>C:\Users\josue\OneDrive\Desktop\Micros\Lab 1\Laboratorio 1\Laboratorio 1\main.asm</FILE><LINE>149</LINE></LOOP2>
+ </LABELS>
+</ASSEMBLER_INFO>
